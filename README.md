@@ -1,8 +1,10 @@
 # Hochschulverwaltung
 
-Das Python-Programm wurde im Rahmen des Semesterprojekts im Modul Datenbankentechnologien entwickelt. Es ermöglicht zwei Abfragen
+Das Python-Programm wurde im Rahmen des Semesterprojekts im Modul Datenbankentechnologien entwickelt. Es ermöglicht folgende zwei Abfragen
 - Modulbuchungen 
-- Prüfungsnoten anhand einer Matrikelnummer. Die zugrunde liegende MySQL-Datenbank enthält fiktive Testdaten.
+- Prüfungsnoten
+anhand einer Matrikelnummer.
+Die zugrunde liegende MySQL-Datenbank enthält fiktive Testdaten.
 
 ## Einrichtung und Ausführung
 
