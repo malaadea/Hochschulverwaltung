@@ -44,7 +44,7 @@ Nach einer erfolgreichen Abfrage zeigt das Programm die Anzahl der gefundenen Da
 
 ## Beispielabfragen
 
-Für die Anzeige der Modulbuchungen wird die Abfrage **1** ausgewählt und die Test-Matrikelnummer **260001** eingegeben. Das Programm gibt den Namen der zugehörigen Testperson, **Lina Meier**, sowie sechs Modulbuchungen mit Semester und Buchungsstatus aus.
+Für die Anzeige der Modulbuchungen wird die **Abfrage 1** ausgewählt und die Test-Matrikelnummer **260001** eingegeben. 
 
 ### Abfrage 1 – Modulbuchungen
 
@@ -57,7 +57,9 @@ Für die Anzeige der Modulbuchungen wird die Abfrage **1** ausgewählt und die T
 | Projektmanagement | 3 | angemeldet |
 | Prozessmanagement | 3 | angemeldet |
 
-**Ergebnis:** Die Abfrage war erfolgreich und lieferte sechs Modulbuchungen.
+**Ergebnis:** Das Programm gibt den Namen der zugehörigen Testperson, **Lina Meier**, sowie sechs Modulbuchungen mit Semester und Buchungsstatus aus.
+
+Für die Anzeige der Prüfungsnoten wird die **Abfrage 2** ausgewählt und die Test-Matrikelnummer **260001** eingegeben. 
 
 ### Abfrage 2 – Prüfungsnoten
 
@@ -70,6 +72,6 @@ Für die Anzeige der Modulbuchungen wird die Abfrage **1** ausgewählt und die T
 | Finanzmanagement | 5 | 2 | 4.50 |
 | Prozessmanagement | 4 | 1 | 6.00 |
 
-**Ergebnis:** Die Abfrage war erfolgreich und lieferte sechs Prüfungsversuche.
+**Ergebnis:** Die Abfrage war erfolgreich und lieferte sechs Prüfungsversuche mit Angaben der Versuchen und Noten.
 
 Nach jeder Abfrage erscheint das Hauptmenü erneut. Der Menüpunkt **0** beendet das Programm.
