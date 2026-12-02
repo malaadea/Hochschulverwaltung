@@ -11,11 +11,11 @@ Die zugrunde liegende MySQL-Datenbank enthält fiktive Testdaten.
 
 Für beide Abfragen dient die Matrikelnummer zur Identifikation der studierenden Person. Die Ausgabe enthält den Vor- und Nachnamen sowie die Matrikelnummer.
 
-### Modulbuchungen anzeigen (Menüpunkt 1)
+### Modulbuchungen anzeigen (Abfrage 1)
 
 Die Abfrage ermittelt die Modulbuchungen zur eingegebenen Matrikelnummer. Für jede Buchung werden der Name des Moduls, das Semester und der Buchungsstatus angezeigt. Der Status gibt beispielsweise an, ob eine Buchung als «angemeldet» oder «abgeschlossen» erfasst ist.
 
-### Prüfungsnoten anzeigen (Menüpunkt 2)
+### Prüfungsnoten anzeigen (Abfrage 2)
 
 Die Abfrage ermittelt die erfassten Prüfungsversuche zur eingegebenen Matrikelnummer. Für jeden Versuch werden das zugehörige Modul, die Prüfungsnummer, die Versuchszahl und die Note ausgegeben. Mehrere Versuche derselben Prüfung erscheinen in separaten Zeilen. Eine noch ausstehende Note wird als «offen» angezeigt.
 
@@ -42,6 +42,33 @@ Nach einer erfolgreichen Abfrage zeigt das Programm die Anzahl der gefundenen Da
 
 ## Beispielabfrage
 
-Für die Anzeige der Modulbuchungen wird der Menüpunkt **1** ausgewählt und die Test-Matrikelnummer **260001** eingegeben. Das Programm gibt den Namen der zugehörigen Testperson, **Lina Meier**, sowie sechs Modulbuchungen mit Semester und Buchungsstatus aus.
+Für die Anzeige der Modulbuchungen wird die Abfrage **1** ausgewählt und die Test-Matrikelnummer **260001** eingegeben. Das Programm gibt den Namen der zugehörigen Testperson, **Lina Meier**, sowie sechs Modulbuchungen mit Semester und Buchungsstatus aus.
 
-Über den Menüpunkt **2** lassen sich die Prüfungsnoten mit Prüfungsnummer und Versuchszahl abrufen. Nach einer erfolgreichen Abfrage wird die Anzahl der Ergebnisse angezeigt. Anschliessend erscheint das Hauptmenü erneut. Der Menüpunkt **0** beendet das Programm.
+Resultat der Abfrage:
+
+Name: Lina Meier
+Matrikelnummer: 260001
+Data Analytics | Semester 3 | abgeschlossen
+Datenbanken | Semester 3 | angemeldet
+Finanzmanagement | Semester 3 | angemeldet
+Programmierung | Semester 3 | abgeschlossen
+Projektmanagement | Semester 3 | angemeldet
+Prozessmanagement | Semester 3 | angemeldet
+Abfrage erfolgreich. Anzahl Ergebnisse: 6
+
+
+Über die Abfrage **2** lassen sich die Prüfungsnoten mit Prüfungsnummer und Versuchszahl abrufen. Nach einer erfolgreichen Abfrage wird die Anzahl der Ergebnisse angezeigt. 
+
+Resultat der Abfrage:
+
+Name: Lina Meier
+Matrikelnummer: 260001
+Data Analytics | Prüfung Nr. 6 | Versuch 1 | Note 4.00
+Datenbanken | Prüfung Nr. 1 | Versuch 1 | Note 4.50
+Datenbanken | Prüfung Nr. 2 | Versuch 1 | Note 5.00
+Finanzmanagement | Prüfung Nr. 5 | Versuch 1 | Note 3.50
+Finanzmanagement | Prüfung Nr. 5 | Versuch 2 | Note 4.50
+Prozessmanagement | Prüfung Nr. 4 | Versuch 1 | Note 6.00
+Abfrage erfolgreich. Anzahl Ergebnisse: 6
+
+Anschliessend erscheint das Hauptmenü erneut. Mit **0** wird das Programm beendet.
