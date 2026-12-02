@@ -26,7 +26,7 @@ Nach einer erfolgreichen Abfrage zeigt das Programm die Anzahl der gefundenen Da
 ## Voraussetzungen
 
 - macOS oder Windows
-- Ein lokaler MySQL-Server ab Version 8.0 mit Zugang zum Benutzer `root`
+- Ein lokaler MySQL-Server mit Zugang zum Benutzer `root`
 - `uv` für die Ausführung des Python-Programms
 
 ## Einrichtung und Ausführung
