@@ -31,16 +31,32 @@ Nach einer erfolgreichen Abfrage zeigt das Programm die Anzahl der gefundenen Da
 
 ## Einrichtung und Ausführung
 
-1. Das Repository über **Code → Download ZIP** herunterladen und entpacken.
-2. MySQL starten und die Datei `hochschulverwaltung_fhnw.sql` einmalig ausführen, beispielsweise in MySQL Workbench. Dadurch wird die Datenbank `hochschulverwaltung` mit den zugehörigen Testdaten erstellt.
-3. Den entpackten Ordner in Visual Studio Code öffnen und über **Terminal → New Terminal** ein Terminal starten.
-4. Bei installiertem `uv` lässt sich das Programm unter macOS und Windows mit folgendem Befehl ausführen:
+### Voraussetzungen
 
-   ```bash
-   uv run --no-project --python 3.13 --with mysql-connector-python hochschulverwaltung.py
-   ```
+- Git, Visual Studio Code und `uv` sind installiert.
+- Ein lokaler MySQL-Server ist erreichbar. Der Zugang als Benutzer `root` ist vorhanden.
+- Die Einladung zum privaten GitHub-Repository wurde angenommen.
 
-5. Beim Programmstart das Passwort des lokalen MySQL-Benutzers `root` eingeben. Die Passworteingabe wird im Terminal ausgeblendet.
+### 1. Projekt in Visual Studio Code öffnen
+
+1. Auf GitHub im Repository **Hochschulverwaltung** unter **Code → HTTPS** die Repository-URL kopieren.
+2. In der installierten Visual-Studio-Code-App die Befehlspalette öffnen (`⌘⇧P` auf macOS, `Ctrl+Shift+P` auf Windows).
+3. **Git: Clone** auswählen und die kopierte URL einfügen. Falls eine Anmeldung verlangt wird, das GitHub-Konto verwenden, mit dem die Einladung angenommen wurde.
+4. Einen bestehenden Speicherort wie **Dokumente** auswählen. Git erstellt den Projektordner automatisch. Sobald **Open** erscheint, den geklonten Ordner öffnen.
+
+### 2. Datenbank einrichten
+
+Den lokalen MySQL-Server starten. In MySQL Workbench die Datei `hochschulverwaltung_fhnw.sql` aus dem geklonten Projektordner öffnen und das gesamte Skript einmalig ausführen. Dadurch wird die Datenbank `hochschulverwaltung` mit den fiktiven Testdaten erstellt.
+
+### 3. Programm starten
+
+Im Explorer von Visual Studio Code mit der rechten Maustaste auf den Ordner klicken, der die Datei `hochschulverwaltung.py` enthält. **Open in Integrated Terminal** auswählen und im neu geöffneten Terminal folgenden Befehl ausführen.
+
+```sh
+uv run --no-project --python 3.13 --with mysql-connector-python python ./hochschulverwaltung.py
+```
+
+Bei der Abfrage **MySQL-Passwort** das Passwort des eigenen lokalen MySQL-Benutzers `root` eingeben. Während der Eingabe werden keine Zeichen angezeigt.
 
 ## Beispielabfragen
 
