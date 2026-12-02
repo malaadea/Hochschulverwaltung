@@ -7,7 +7,7 @@ Das Python-Programm wurde im Rahmen des Semesterprojekts im Modul Datenbankentec
 
 Die zugrunde liegende MySQL-Datenbank enthält fiktive Testdaten. Das SQL-Skript hochschulverwaltung_fhnw.sql setzt das Entity-Relationship-Modell (ERM) des Semesterprojekts in MySQL um. Die Entitäten und ihre Beziehungen werden in der Projektdokumentation erläutert.
 
-![ER-Modell der Hochschulverwaltung](erm-modell.png)
+![ER-Modell der Hochschulverwaltung](./erm-modell.png)
 
 ## Abfragefunktionen
 
