@@ -1,6 +1,8 @@
-# Hochschulverwaltung FHNW
+# Hochschulverwaltung
 
-Das Python-Programm wurde im Rahmen des Semesterprojekts im Modul Datenbankentechnologien entwickelt. Es ermöglicht die Abfrage von Modulbuchungen und Prüfungsnoten anhand einer Matrikelnummer. Die zugrunde liegende MySQL-Datenbank enthält fiktive Testdaten.
+Das Python-Programm wurde im Rahmen des Semesterprojekts im Modul Datenbankentechnologien entwickelt. Es ermöglicht zwei Abfragen
+- Modulbuchungen 
+- Prüfungsnoten anhand einer Matrikelnummer. Die zugrunde liegende MySQL-Datenbank enthält fiktive Testdaten.
 
 ## Einrichtung und Ausführung
 
