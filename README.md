@@ -90,4 +90,4 @@ Für die Anzeige der Prüfungsnoten wird die **Abfrage 2** ausgewählt und die T
 
 **Ergebnis:** Die Abfrage war erfolgreich und lieferte sechs Prüfungsversuche mit Angaben der Versuchen und Noten.
 
-Nach jeder Abfrage erscheint das Hauptmenü erneut. Der Menüpunkt **0** beendet das Programm.
+Nach jeder Abfrage erscheint das Hauptmenü erneut. Die Eingabe **0** beendet das Programm.
