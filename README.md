@@ -60,9 +60,9 @@ Bei der Abfrage **MySQL-Passwort** das Passwort des eigenen lokalen MySQL-Benutz
 
 ## Beispielabfragen
 
-Für die Anzeige der Modulbuchungen wird die **Abfrage 1** ausgewählt und die Test-Matrikelnummer **260001** eingegeben. 
-
 ### Abfrage 1 – Modulbuchungen
+
+Für die Anzeige der Modulbuchungen wird die **Abfrage 1** ausgewählt und die Test-Matrikelnummer **260001** eingegeben. 
 
 | Modul | Semester | Buchungsstatus |
 | --- | ---: | --- |
@@ -75,9 +75,9 @@ Für die Anzeige der Modulbuchungen wird die **Abfrage 1** ausgewählt und die T
 
 **Ergebnis:** Das Programm gibt den Namen der zugehörigen Testperson, **Lina Meier**, sowie sechs Modulbuchungen mit Semester und Buchungsstatus aus.
 
-Für die Anzeige der Prüfungsnoten wird die **Abfrage 2** ausgewählt und die Test-Matrikelnummer **260001** eingegeben. 
-
 ### Abfrage 2 – Prüfungsnoten
+
+Für die Anzeige der Prüfungsnoten wird die **Abfrage 2** ausgewählt und die Test-Matrikelnummer **260001** eingegeben. 
 
 | Modul | Prüfungsnummer | Versuch | Note |
 | --- | ---: | ---: | ---: |
