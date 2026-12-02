@@ -11,7 +11,7 @@ Die zugrunde liegende MySQL-Datenbank enthält fiktive Testdaten. Das SQL-Skript
 
 ## Abfragefunktionen
 
-Für beide Abfragen dient die Matrikelnummer zur Identifikation der studierenden Person. Die Ausgabe enthält den Vor- und Nachnamen sowie die Matrikelnummer.
+Für beide Abfragen dient die Matrikelnummer zur Identifikation der studierenden Person. Die Ausgabe enthält den Vor- und Nachnamen, die Matrikelnummer sowie die Resultate der Abfrage.
 
 ### Modulbuchungen anzeigen (Abfrage 1)
 
