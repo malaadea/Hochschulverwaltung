@@ -1,13 +1,13 @@
 # Hochschulverwaltung
 
-Das Python-Programm wurde im Rahmen des Semesterprojekts im Modul Datenbankentechnologien entwickelt. Anhand einer Matrikelnummer können zwei Arten von Daten abgefragt werden.
+Das Python-Programm wurde im Rahmen des Semesterprojekts im Modul Datenbankentechnologien erstellt. Anhand einer Matrikelnummer können zwei Arten von Daten abgefragt werden.
 
 - Modulbuchungen
 - Prüfungsnoten
 
-Die zugrunde liegende MySQL-Datenbank enthält fiktive Testdaten. Das SQL-Skript hochschulverwaltung_fhnw.sql setzt das Entity-Relationship-Modell (ERM) des Semesterprojekts in MySQL um. Die Entitäten und ihre Beziehungen werden in der Projektdokumentation erläutert.
+Die zugrunde liegende MySQL-Datenbank enthält fiktive Testdaten. Das SQL-Skript hochschulverwaltung_fhnw.sql setzt das Entity-Relationship-Modell (ERM) in MySQL um. Die Entitäten und ihre Beziehungen werden in der Projektdokumentation erläutert.
 
-![ER-Modell der Hochschulverwaltung](./erm-modell.png)
+![ER-Modell der Hochschulverwaltung](./ERM%20Hochschulverwaltung.png)
 
 ## Abfragefunktionen
 
@@ -46,31 +46,34 @@ Nach einer erfolgreichen Abfrage zeigt das Programm die Anzahl der gefundenen Da
 
 Für die Anzeige der Modulbuchungen wird die Abfrage **1** ausgewählt und die Test-Matrikelnummer **260001** eingegeben. Das Programm gibt den Namen der zugehörigen Testperson, **Lina Meier**, sowie sechs Modulbuchungen mit Semester und Buchungsstatus aus.
 
-Resultat der Abfrage:
+## Beispielabfragen
 
-Name: Lina Meier
-Matrikelnummer: 260001
-Data Analytics | Semester 3 | abgeschlossen
-Datenbanken | Semester 3 | angemeldet
-Finanzmanagement | Semester 3 | angemeldet
-Programmierung | Semester 3 | abgeschlossen
-Projektmanagement | Semester 3 | angemeldet
-Prozessmanagement | Semester 3 | angemeldet
-Abfrage erfolgreich. Anzahl Ergebnisse: 6
+Beide Abfragen beziehen sich auf die fiktive Testperson **Lina Meier** mit der Matrikelnummer **260001**.
 
+### Abfrage 1 – Modulbuchungen
 
-Über die Abfrage **2** lassen sich die Prüfungsnoten mit Prüfungsnummer und Versuchszahl abrufen. Nach einer erfolgreichen Abfrage wird die Anzahl der Ergebnisse angezeigt. 
+| Modul | Semester | Buchungsstatus |
+| --- | ---: | --- |
+| Data Analytics | 3 | abgeschlossen |
+| Datenbanken | 3 | angemeldet |
+| Finanzmanagement | 3 | angemeldet |
+| Programmierung | 3 | abgeschlossen |
+| Projektmanagement | 3 | angemeldet |
+| Prozessmanagement | 3 | angemeldet |
 
-Resultat der Abfrage:
+**Ergebnis:** Die Abfrage war erfolgreich und lieferte sechs Modulbuchungen.
 
-Name: Lina Meier
-Matrikelnummer: 260001
-Data Analytics | Prüfung Nr. 6 | Versuch 1 | Note 4.00
-Datenbanken | Prüfung Nr. 1 | Versuch 1 | Note 4.50
-Datenbanken | Prüfung Nr. 2 | Versuch 1 | Note 5.00
-Finanzmanagement | Prüfung Nr. 5 | Versuch 1 | Note 3.50
-Finanzmanagement | Prüfung Nr. 5 | Versuch 2 | Note 4.50
-Prozessmanagement | Prüfung Nr. 4 | Versuch 1 | Note 6.00
-Abfrage erfolgreich. Anzahl Ergebnisse: 6
+### Abfrage 2 – Prüfungsnoten
 
-Anschliessend erscheint das Hauptmenü erneut. Mit **0** wird das Programm beendet.
+| Modul | Prüfungsnummer | Versuch | Note |
+| --- | ---: | ---: | ---: |
+| Data Analytics | 6 | 1 | 4.00 |
+| Datenbanken | 1 | 1 | 4.50 |
+| Datenbanken | 2 | 1 | 5.00 |
+| Finanzmanagement | 5 | 1 | 3.50 |
+| Finanzmanagement | 5 | 2 | 4.50 |
+| Prozessmanagement | 4 | 1 | 6.00 |
+
+**Ergebnis:** Die Abfrage war erfolgreich und lieferte sechs Prüfungsversuche.
+
+Nach jeder Abfrage erscheint das Hauptmenü erneut. Der Menüpunkt **0** beendet das Programm.
