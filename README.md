@@ -1,10 +1,31 @@
 # Hochschulverwaltung
 
-Das Python-Programm wurde im Rahmen des Semesterprojekts im Modul Datenbankentechnologien entwickelt. Es ermöglicht folgende zwei Abfragen
-- Modulbuchungen 
+Das Python-Programm wurde im Rahmen des Semesterprojekts im Modul Datenbankentechnologien entwickelt. Anhand einer Matrikelnummer können zwei Arten von Daten abgefragt werden.
+
+- Modulbuchungen
 - Prüfungsnoten
-anhand einer Matrikelnummer.
+
 Die zugrunde liegende MySQL-Datenbank enthält fiktive Testdaten.
+
+## Abfragefunktionen
+
+Für beide Abfragen dient die Matrikelnummer zur Identifikation der studierenden Person. Die Ausgabe enthält den Vor- und Nachnamen sowie die Matrikelnummer.
+
+### Modulbuchungen anzeigen (Menüpunkt 1)
+
+Die Abfrage ermittelt die Modulbuchungen zur eingegebenen Matrikelnummer. Für jede Buchung werden der Name des Moduls, das Semester und der Buchungsstatus angezeigt. Der Status gibt beispielsweise an, ob eine Buchung als «angemeldet» oder «abgeschlossen» erfasst ist.
+
+### Prüfungsnoten anzeigen (Menüpunkt 2)
+
+Die Abfrage ermittelt die erfassten Prüfungsversuche zur eingegebenen Matrikelnummer. Für jeden Versuch werden das zugehörige Modul, die Prüfungsnummer, die Versuchszahl und die Note ausgegeben. Mehrere Versuche derselben Prüfung erscheinen in separaten Zeilen. Eine noch ausstehende Note wird als «offen» angezeigt.
+
+Nach einer erfolgreichen Abfrage zeigt das Programm die Anzahl der gefundenen Datensätze an und kehrt zum Hauptmenü zurück. Falls die Matrikelnummer unbekannt ist oder zur gewählten Abfrage keine Einträge vorliegen, erscheint ein entsprechender Hinweis.
+
+## Voraussetzungen
+
+- macOS oder Windows
+- Ein lokaler MySQL-Server ab Version 8.0 mit Zugang zum Benutzer `root`
+- `uv` für die Ausführung des Python-Programms
 
 ## Einrichtung und Ausführung
 
