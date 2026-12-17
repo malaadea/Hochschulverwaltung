@@ -5,7 +5,7 @@ Das Python-Programm wurde im Rahmen des Semesterprojekts im Modul Datenbankentec
 - Modulbuchungen
 - Prüfungsnoten
 
-Die zugrunde liegende MySQL-Datenbank enthält fiktive Testdaten. Das SQL-Skript `hochschulverwaltung_fhnw.sql` setzt das Entity-Relationship-Modell (ERM) in MySQL um. Die Entitäten und ihre Beziehungen werden in der Projektdokumentation erläutert.
+Die zugrunde liegende MySQL-Datenbank enthält fiktive Testdaten. Das SQL-Skript `Hochschulverwaltung_DDL.sql` setzt das Entity-Relationship-Modell (ERM) in MySQL um. Die Entitäten und ihre Beziehungen werden in der Projektdokumentation erläutert.
 
 ![ER-Modell der Hochschulverwaltung](./ERM%20Hochschulverwaltung.png)
 
@@ -46,7 +46,7 @@ Nach einer erfolgreichen Abfrage zeigt das Programm die Anzahl der gefundenen Da
 
 ### 2. Datenbank einrichten
 
-Den lokalen MySQL-Server starten. In MySQL Workbench die Datei `hochschulverwaltung_fhnw.sql` aus dem geklonten Projektordner öffnen und das gesamte Skript einmalig ausführen. Dadurch wird die Datenbank `hochschulverwaltung` mit den fiktiven Testdaten erstellt.
+Den lokalen MySQL-Server starten. In MySQL Workbench die Datei `Hochschulverwaltung_DDL.sql` aus dem geklonten Projektordner öffnen und das gesamte Skript einmalig ausführen. Dadurch wird die Datenbank `hochschulverwaltung` mit den fiktiven Testdaten erstellt.
 
 ### 3. Programm starten
 
@@ -67,11 +67,11 @@ Für die Anzeige der Modulbuchungen wird die **Abfrage 1** ausgewählt und die T
 | Modul | Semester | Buchungsstatus |
 | --- | ---: | --- |
 | Data Analytics | 3 | abgeschlossen |
-| Datenbanken | 3 | angemeldet |
-| Finanzmanagement | 3 | angemeldet |
-| Programmierung | 3 | abgeschlossen |
+| Datenbanken | 3 | abgeschlossen |
+| Finanzmanagement | 3 | abgeschlossen |
+| Programmierung | 3 | angemeldet |
 | Projektmanagement | 3 | angemeldet |
-| Prozessmanagement | 3 | angemeldet |
+| Prozessmanagement | 3 | abgeschlossen |
 
 **Ergebnis:** Das Programm gibt den Namen der zugehörigen Testperson, **Lina Meier**, sowie sechs Modulbuchungen mit Semester und Buchungsstatus aus.
 
