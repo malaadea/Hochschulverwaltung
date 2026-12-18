@@ -1,6 +1,6 @@
 # Hochschulverwaltung
 
-Das Python-Programm wurde im Rahmen des Semesterprojekts im Modul Datenbankentechnologien erstellt. Anhand einer Matrikelnummer können zwei Arten von Daten abgefragt werden.
+Das Python-Programm wurde im Rahmen des Semesterprojekts im Modul Datenbanktechnologien erstellt. Anhand einer Matrikelnummer können zwei Arten von Daten abgefragt werden.
 
 - Modulbuchungen
 - Prüfungsnoten
