@@ -41,7 +41,7 @@ Nach einer erfolgreichen Abfrage zeigt das Programm die Anzahl der gefundenen Da
 
 1. Auf GitHub im Repository **Hochschulverwaltung** unter **Code → HTTPS** die Repository-URL kopieren.
 2. In der installierten Visual-Studio-Code-App die Befehlspalette öffnen (`⌘⇧P` auf macOS, `Ctrl+Shift+P` auf Windows).
-3. **Git: Clone** auswählen und die kopierte URL einfügen. Falls eine Anmeldung verlangt wird, das GitHub-Konto verwenden, mit dem die Einladung angenommen wurde.
+3. 3. **Git: Clone** auswählen und die kopierte URL einfügen.
 4. Einen bestehenden Speicherort wie **Dokumente** auswählen. Git erstellt den Projektordner automatisch. Sobald **Open** erscheint, den geklonten Ordner öffnen.
 
 ### 2. Datenbank einrichten
