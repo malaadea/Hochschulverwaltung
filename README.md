@@ -35,7 +35,7 @@ Nach einer erfolgreichen Abfrage zeigt das Programm die Anzahl der gefundenen Da
 
 - Git, Visual Studio Code und `uv` sind installiert.
 - Ein lokaler MySQL-Server ist erreichbar. Der Zugang als Benutzer `root` ist vorhanden.
-- Die Einladung zum privaten GitHub-Repository wurde angenommen.
+- Das GitHub-Repository ist öffentlich zugänglich.
 
 ### 1. Projekt in Visual Studio Code öffnen
 
