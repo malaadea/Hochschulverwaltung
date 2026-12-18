@@ -7,7 +7,7 @@ Das Python-Programm wurde im Rahmen des Semesterprojekts im Modul Datenbanktechn
 
 Die zugrunde liegende MySQL-Datenbank enthält fiktive Testdaten. Das SQL-Skript `Hochschulverwaltung_DDL.sql` setzt das Entity-Relationship-Modell (ERM) in MySQL um. Die Entitäten und ihre Beziehungen werden in der Projektdokumentation erläutert.
 
-![ER-Modell der Hochschulverwaltung]./ERM_Hochschulverwaltung.png
+![ER-Modell der Hochschulverwaltung](./ERM%20Hochschulverwaltung.png)
 
 ## Abfragefunktionen
 
