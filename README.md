@@ -23,16 +23,11 @@ Die Abfrage ermittelt die erfassten Prüfungsversuche zur eingegebenen Matrikeln
 
 Nach einer erfolgreichen Abfrage zeigt das Programm die Anzahl der gefundenen Datensätze an und kehrt zum Hauptmenü zurück. Falls die Matrikelnummer unbekannt ist oder zur gewählten Abfrage keine Einträge vorliegen, erscheint ein entsprechender Hinweis.
 
-## Voraussetzungen
-
-- macOS oder Windows
-- Ein lokaler MySQL-Server mit Zugang zum Benutzer `root`
-- `uv` für die Ausführung des Python-Programms
-
 ## Einrichtung und Ausführung
 
 ### Voraussetzungen
 
+- macOS oder Windows
 - Git, Visual Studio Code und `uv` sind installiert.
 - Ein lokaler MySQL-Server ist erreichbar. Der Zugang als Benutzer `root` ist vorhanden.
 - Das GitHub-Repository ist öffentlich zugänglich.
