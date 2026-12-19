@@ -28,9 +28,9 @@ Nach einer erfolgreichen Abfrage zeigt das Programm die Anzahl der gefundenen Da
 ### Voraussetzungen
 
 - macOS oder Windows
-- MySQL Workbench ist installiert.
 - Git, Visual Studio Code und `uv` sind installiert.
 - Ein lokaler MySQL-Server ist erreichbar. Der Zugang als Benutzer `root` ist vorhanden.
+- MySQL Workbench ist installiert.
 - Das GitHub-Repository ist öffentlich zugänglich.
 
 ### 1. Projekt in Visual Studio Code öffnen
